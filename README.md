@@ -17,7 +17,8 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 
 ## Demo Videos
-[Watch Video](https://www.youtube.com/playlist?list=PLgjQN-RUJyF9Xy75jgfA1SR_Nxq-ofn3B)
+- [Watch the Playlist](https://www.youtube.com/playlist?list=PLgjQN-RUJyF9Xy75jgfA1SR_Nxq-ofn3B)
+
    
 
 
